@@ -1,0 +1,135 @@
+:root {
+
+    --fuente: "Lucida Console", "Courier New", monospace;
+    --color-texto: blue;
+    --color-fondo:#395B50;
+    --color-primario:#71f127;
+    --color-texto: rgb(10, 10, 10);
+    --color-claro: rgb(15, 20, 20);
+    --yellow:lab(80.54% -29.09 75.27);
+    --cyan:blue;
+    --orange:rgb(10, 13, 206);
+    --green: rgb(245, 98, 0);
+
+
+
+}
+
+body {
+    font-family: var(--fuente);
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    font-size: 16px;
+    line-height: 1.6;
+
+}
+
+h1 {
+    font-size: 2rem;
+    color: var(--color-primario);
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: var(--color-primario);
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 1.15rem;
+    color: var(--color-texto);
+    margin-bottom: 8px;
+}
+
+a {
+    color: var(--color-primario);
+    text-decoration: none;
+}
+
+header {
+    background-color: var(--color-primario);
+    color: rgb(156, 33, 140);
+    padding: 24px 32px;
+    text-align: center;
+}
+
+header h1 {
+    color: rgb(14, 13, 13);
+    margin-bottom: 12px;
+}
+
+nav a {
+    color: var(--color-claro);
+    margin: 0 12px;
+    font-weight: bold;
+    padding: 4px 8px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+nav a:hover {
+    color: rgb(10, 9, 9);
+    border-bottom: 2px solid rgb(194, 115, 115);
+}
+
+article {
+    border: 1px solid var(--color-claro);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 30px;
+}
+
+footer {
+    background-color: var(--color-texto);
+    color: rgb(20, 18, 18);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.875rem;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--color-claro);
+}
+a {     transition: color 0.3s; } 
+
+article:hover {
+    color: rgb(176, 216, 31);
+    border-bottom: 2px solid rgb(194, 115, 115);
+}
+#habilidades::before{
+  content: "★";
+  color:   var(--yellow);
+  position: rigth;
+  left:     0;
+}
+nav a:active {
+  transform: scale(0.94);
+  background: var(--cyan);
+}
+p::selection {
+  background: var(--purple);
+  color:       #d10808;
+}
+.botines::after{
+     content:     "OFERTA";
+  background: var(--orange);
+  color:       #0a0a96;
+  font-size:  .6rem;
+  padding:    2px 6px;
+}
+
+  li:first-child { color: var(--green); }
+
